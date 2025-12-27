@@ -1,0 +1,13 @@
+Video URL:
+https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/4f8e7c3278c54541/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/4f8e7c3278c54541/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/rfHzg7YK/Toonworld4all-Dragon-Ball-Super-Ep-120-BD-1080p-x265-10bit-Multi-Audio-ESubs-thumbnail.jpg
+
+Subtitles:
+  - eng (Songs & Signs (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/057dddd6ae7bdaa6_eng_0.ass
+  - eng (Closed Captions (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/21c0aaf326b65d34_eng_1.ass
+  - eng (Crunchyroll Subs (RH)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/cc284e4214cf1043_eng_2.ass
